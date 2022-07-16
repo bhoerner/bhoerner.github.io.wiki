@@ -3,7 +3,7 @@
   <head>
     <title>Brittany's Portfolio Website</title>
     <meta charset="uf-8">
-    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="home.css">
     <link rel="preconnect" href="https://fonts.googleapis.com"> 
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> 
     <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;1,400;1,700&display=swap" rel="stylesheet">
